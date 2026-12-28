@@ -1,6 +1,4 @@
 # Murphy-Crew-ComfyUI-Workflows
-Free ComfyUI Workflows by the Murphy Crew (Murphy &amp; the Ziggys)
-
 # 🎬 ComfyUI Workflows – Murphy Crew (Murphy & the Ziggys)
 
 🇬🇧 **Welcome to our Workflow Archive!**  
