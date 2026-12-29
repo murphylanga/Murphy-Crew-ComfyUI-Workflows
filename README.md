@@ -19,4 +19,6 @@ Schaut euch die passenden Erklärvideos auf unserem Kanal an! Am einfachsten fin
 
 ---
 ### 📂 Aktuelle Workflows / Current Workflows
-* **MiniMax H3 PIKA Easy Workflow Pack** – Easy Workflow, Promptmixer-Erweiterung (inkl. aller Modell-Download-Links) & Murphys Complete Workflow (ab 12 GB VRAM / tested on 16 GB VRAM).
+- **MiniMax H3 PIKA Easy Workflow Pack** – Easy Workflow, Promptmixer-Erweiterung (inkl. aller Modell-Download-Links) & Murphys Complete Workflow (ab 12 GB VRAM / tested on 16 GB VRAM).
+
+[![Download MiniMax Workflow Collection v3](https://img.shields.io/badge/⬇️_Download-MiniMax_Workflow_Collection_v3-2ea44f?style=for-the-badge)](https://github.com/murphylanga/Murphy-Crew-ComfyUI-Workflows/raw/main/Murphy-Crew-ComfyUI_Minimax_workflow_collection_v3.zip)
