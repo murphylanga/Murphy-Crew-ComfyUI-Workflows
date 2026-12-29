@@ -1,4 +1,5 @@
-# Murphy-Crew-ComfyUI-Workflows
+[![Murphy Crew – ComfyUI Tutorials auf YouTube](banner.jpg)](https://www.youtube.com/channel/UCX3CsqqI_MtPiNPreR16q7Q)
+
 # 🎬 ComfyUI Workflows – Murphy Crew (Murphy & the Ziggys)
 
 🇬🇧 **Welcome to our Workflow Archive!**  
